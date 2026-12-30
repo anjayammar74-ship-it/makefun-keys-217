@@ -1,19 +1,16 @@
-#!/usr/bin/env python3
-"""Write the keys' one-sentence excuse to /output/entry.txt."""
-
 import os
 
-SENTENCE = (
-    "Look, we clicked the latch shut at 7:42 to dodge the chicken juice leaking "
-    "from your two grocery bags — ask the spare under the mat, he's been "
-    "rehearsing this rescue all year."
+ENTRY = (
+    "At 6:42 my daughter Maya clipped my keys to her Hello Kitty ring, "
+    "zipped them into her lunchbox, and that lunchbox is now locked "
+    "inside Room 12 at Lincoln Elementary until 3:15."
 )
 
 
-def main() -> None:
+def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(SENTENCE)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY.strip())
 
 
 if __name__ == "__main__":
